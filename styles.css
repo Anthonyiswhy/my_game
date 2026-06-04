@@ -1,0 +1,63 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  align-items: center;
+  background: #17202a;
+  color: #f7f9fb;
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.game-shell {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  width: min(100vw, 440px);
+}
+
+canvas {
+  aspect-ratio: 2 / 3;
+  background: #87ceeb;
+  border: 2px solid #eef3f6;
+  border-radius: 8px;
+  display: block;
+  image-rendering: pixelated;
+  max-height: calc(100vh - 84px);
+  max-width: 100%;
+  touch-action: manipulation;
+  width: 100%;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+button {
+  background: #f5c242;
+  border: 0;
+  border-radius: 6px;
+  color: #121212;
+  cursor: pointer;
+  flex: 1;
+  font-size: 16px;
+  font-weight: 700;
+  min-height: 42px;
+}
+
+button:active {
+  transform: translateY(1px);
+}

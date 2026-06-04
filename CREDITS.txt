@@ -1,0 +1,10 @@
+Bird sprite:
+"[LPC] Birds" by bluecarrot16, commissioned by castelonia.
+Source: https://opengameart.org/content/lpc-birds
+License options listed on OpenGameArt include CC-BY 4.0, CC-BY 3.0,
+CC-BY-SA 4.0, CC-BY-SA 3.0, GPL 3.0, GPL 2.0, and OGA-BY 3.0.
+
+Background music:
+"8 Bit Concentration Loop" by cosmac.
+Source: https://opengameart.org/content/8-bit-concentration-loop
+License: CC0
