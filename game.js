@@ -8,8 +8,8 @@ const HEIGHT = canvas.height;
 
 const config = {
   gravity: 900,
-  baseFlap: -340,
-  maxFallSpeed: 520,
+  baseFlap: -330,
+  maxFallSpeed: 9999,
   pipeWidth: 80,
   basePipeGap: 155,
   basePipeSpeed: 210,
@@ -189,10 +189,7 @@ function endGame() {
 
 function flap() {
   const bird = game.bird;
-  const fallingPenalty = Math.max(0, bird.velocity) * 0.28;
-  const flapStrength = Math.min(-220, config.baseFlap + fallingPenalty);
-
-  bird.velocity = flapStrength;
+  bird.velocity = config.baseFlap;
   bird.rotation = -30;
   playFlapSound();
 }
@@ -364,7 +361,7 @@ function drawBird() {
 
   ctx.save();
   ctx.translate(bird.x, bird.y);
-  ctx.rotate((-bird.rotation * Math.PI) / 180);
+  ctx.rotate((bird.rotation * Math.PI) / 180);
   ctx.scale(-1, 1);
 
   if (birdImage.complete) {
@@ -377,17 +374,11 @@ function drawBird() {
       -drawSize / 2,
       -drawSize / 2,
       drawSize,
-      drawSize,
+      drawSize
     );
   } else {
-    ctx.fillStyle = colors.gold;
-    ctx.beginPath();
-    ctx.moveTo(-16, 0);
-    ctx.lineTo(14, -11);
-    ctx.lineTo(10, 0);
-    ctx.lineTo(14, 11);
-    ctx.closePath();
-    ctx.fill();
+    ctx.fillStyle = colors.black;
+    ctx.fillRect(-drawSize / 2, -drawSize / 2, drawSize, drawSize);
   }
 
   ctx.restore();
